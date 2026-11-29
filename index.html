@@ -279,14 +279,27 @@
     </a>
   </div>
 
-  <p class="section-title">Upcoming Events <span style="color:#555; font-weight:400; text-transform:none; letter-spacing:0;">-- updated Nov 28</span></p>
+  <p class="section-title">Upcoming Events <span style="color:#555; font-weight:400; text-transform:none; letter-spacing:0;">-- updated Nov 29</span></p>
 
   <!-- EVENTS_START -->
   <a class="event-card cat-social" data-start="2026-12-02T18:00:00" data-end="2026-12-02T20:00:00" data-address="Flannerys Bar" onclick="openEvent('Flannerys Bar')">
-    <div class="event-date">Wed, Dec 2 -- 6:00 PM <span class="eta-badge">~12 min</span></div>
+    <div class="event-date">Wed, Dec 2 -- 6:00 PM <span class="eta-badge">~10 min</span></div>
     <div class="event-name">Low-Key Data Happy Hour</div>
     <div class="event-address">Flannerys Bar</div>
     <div class="event-note">Bring cash ($20 min for credit card)</div>
+    <button class="commute-btn" onclick="event.stopPropagation(); addCommute(this)">+ Add Commute</button>
+  </a>
+  <a class="event-card cat-social" data-start="2026-12-08T18:30:00" data-end="2026-12-08T20:30:00" data-address="Marsanne, 233 8th Ave, New York, NY 10011" onclick="openEvent('Marsanne, 233 8th Ave, New York, NY 10011')">
+    <div class="event-date">Tue, Dec 8 -- 6:30 PM <span class="eta-badge">~3 min</span></div>
+    <div class="event-name">Dinner w/ Salle @ Marsanne</div>
+    <div class="event-address">Marsanne, 233 8th Ave, New York, NY 10011</div>
+    <button class="commute-btn" onclick="event.stopPropagation(); addCommute(this)">+ Add Commute</button>
+  </a>
+  <a class="event-card" data-start="2026-12-12T16:00:00" data-end="2026-12-12T18:30:00" data-address="10 East 8th Street" onclick="openEvent('10 East 8th Street')">
+    <div class="event-date">Sat, Dec 12 -- 4:00 PM <span class="eta-badge">~15 min</span></div>
+    <div class="event-name">Salon V</div>
+    <div class="event-address">10 East 8th Street</div>
+    <div class="event-note">Single Process Retouch W/ Rough Dry with Noriko, (212) 529-0241</div>
     <button class="commute-btn" onclick="event.stopPropagation(); addCommute(this)">+ Add Commute</button>
   </a>
   <!-- EVENTS_END -->
